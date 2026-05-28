@@ -5,12 +5,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Business+Analytics+%26+Data+Visualization;SQL+%7C+Python+%7C+Tableau+%7C+Power+BI;Cloud+%26+Data+Driven+Solutions;Agile+%7C+Reporting+%7C+Process+Improvement" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MounishKamma&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
----
-
 # 🚀 About Me
 
 - 📊 Business & Data Analyst with experience in Agile/Scrum environments, KPI reporting, and enterprise systems
@@ -18,8 +12,6 @@
 - ☁️ Interested in Cloud Technologies, Business Intelligence, Analytics Engineering, and Process Optimization
 - 📈 Experienced in stakeholder collaboration, reporting automation, dashboard creation, and data storytelling
 - 🎯 Focused on building data-driven solutions that improve operational efficiency and business decision-making
-
----
 
 # 🛠️ Tech Stack
 
@@ -47,8 +39,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
-
 # 📌 Featured Projects
 
 ## 📈 Vendor Performance Analysis
@@ -70,8 +60,6 @@ Python | SQL | Tableau | Pandas | Data Visualization
 ✔ Dashboard Development
 ✔ Data Storytelling
 
----
-
 ## 🌍 COVID-19 Data Analysis Dashboard
 
 ### Technologies Used
@@ -89,8 +77,6 @@ SQL | Tableau | MySQL | Data Visualization
 ✔ Dashboard Reporting
 ✔ Trend Analysis
 ✔ Visualization & Reporting
-
----
 
 ## 🎬 Movie Correlation Analysis
 
@@ -110,39 +96,11 @@ Python | Pandas | Matplotlib | Seaborn
 ✔ Visualization
 ✔ Statistical Analysis
 
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MounishKamma&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MounishKamma&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MounishKamma&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MounishKamma&theme=onedark&margin-w=15&margin-h=15" />
-</p>
-
----
-
 # 🎓 Certifications
 
 - AWS Academy Graduate – Cloud Foundations
 - Data Analysis and Visualization Foundations Specialization
 - CompTIA IT Fundamentals (ITF+)
-
----
 
 # 🌐 Connect With Me
 
@@ -154,8 +112,6 @@ Python | Pandas | Matplotlib | Seaborn
 <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="30" width="40" />
 </a>
 </p>
-
----
 
 # 💬 Professional Summary
 
